@@ -1,0 +1,226 @@
+.header, .home, .scanPage, .expenditurePage, .profileContainer, .container {
+  width: min(1160px, 90%); margin: auto;
+}
+.header, .headerControls, .headerControls a, .headerTitle, .headerTitle span, .button,
+.footerSection, .footerSection a, .actions, .textButton, .productHeader, .insightsHeader,
+.insightProduct, .scanItem, .scanItemDetailsContainer, .challengeButtons, .insightTabs, .trendsTabs {
+  display: flex; align-items: center; gap: .65rem;
+}
+.header { justify-content: space-between; min-height: 88px; }
+.headerTitle { font-weight: 750; font-size: 1.55rem; letter-spacing: -.06em; }
+.headerTitle span { background: hsl(var(--primary)); color: var(--paper); padding: .45rem; border-radius: 12px; }
+.headerControls a, .headerControls button { border: none; padding: .68rem 1rem; border-radius: 12px; font-weight: 550; background: transparent; }
+.headerControls svg { font-size: 1.25rem; }
+.headerControls a:hover, .headerControls a[aria-current], .activeTab { background: var(--soft); color: hsl(var(--primary)); }
+.button, .setButton, .refreshButton, .updateButton, .budgetForm button:first-of-type,
+.savingsForm button:first-of-type, .challengeButtons button:first-child {
+  background: hsl(var(--primary)); color: var(--paper); border: none;
+  font-size: 1rem; font-weight: 600; padding: 1rem 1.4rem; border-radius: 13px; justify-content: center;
+}
+.button:hover:not(:disabled), .setButton:hover:not(:disabled), .updateButton:hover:not(:disabled),
+.refreshButton:hover:not(:disabled), .budgetForm button:first-of-type:hover, .savingsForm button:first-of-type:hover,
+.challengeButtons button:first-child:hover { background: hsl(var(--primary)); filter: brightness(.88); }
+.button svg, .textButton svg { font-size: 1.3rem; }
+.hero, .scanner, .container { display: grid; grid-template-columns: 1.12fr 1fr; align-items: center; gap: 5%; }
+.hero { margin-top: 2rem; }
+.hero h1 { font-size: clamp(2.7rem, 5.3vw, 4.65rem); line-height: 1.04; letter-spacing: -.065em; }
+.hero em { font-style: normal; color: hsl(var(--primary)); }
+.hero p { font-size: 1.2rem; max-width: 28rem; margin: 1.45rem 0 2rem; line-height: 1.6; }
+.hero .button { width: fit-content; padding: 1.15rem 1.6rem; gap: 1rem; }
+.hero img, .scanPhoto, .container::before { border-radius: 28px; }
+.hero img { width: 100%; height: auto; aspect-ratio: 1; }
+.features, .examples > div, .financialGoals, .statsSection, .statsGrid, .categoryGrid, .insightsGrid, .analysis, .fields {
+  display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.25rem;
+}
+.features { margin: 4rem 0; gap: 3rem; }
+.features svg { font-size: 2rem; color: hsl(var(--primary)); }
+.features h2 { margin: .7rem 0 .4rem; }
+.footerSection { justify-content: space-between; border-top: 1px solid var(--line); padding: 1.8rem 0; font-size: .94rem; }
+.footerSection span { color: var(--subtle); margin-left: .8rem; }
+.footerSection a:hover, .details a:hover, .analysis a:hover, .productHeader a:hover { text-decoration: underline; }
+.scanPage, .expenditurePage, .profileContainer, .container { margin-top: 2rem; padding-bottom: 4rem; }
+.scanner, .container { grid-template-columns: .95fr 1.05fr; gap: 0; }
+.scanner, .container, .panel, .resultsStep, .financialGoals > div, .statCard, .profileHeader, .recentlyScanned,
+.insightsContainer, .trendsSection, .chartContainer, .noDataMessage, .errorMessage, .customTooltip {
+  border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line);
+  padding: clamp(1.3rem, 3vw, 2.5rem);
+}
+.scanner, .container { overflow: hidden; padding: 0; }
+.scanPhoto, .container::before { background: url(/indian-groceries.png) center / cover; align-self: stretch; border-radius: 0; min-height: 420px; }
+.container::before { content: ""; }
+.scanControls, .authForm { padding: clamp(1.6rem, 4.3vw, 4.5rem); }
+.scanControls p, .panel > p, .authForm > span, .analysis p, .profileEmail { margin: .65rem 0 1.6rem; color: var(--subtle); display: block; }
+.scanControls > .button, .authForm .button { width: 100%; }
+.divider { display: flex; align-items: center; gap: 1rem; color: var(--subtle); margin: 1.15rem 0; }
+.divider::before,.divider::after { content: ""; background: var(--line); height: 1px; flex: 1; }
+.barcodeInput { display: flex; align-items: center; gap: .6rem; margin: .5rem 0 1.2rem; background: hsl(var(--background)); border: 1px solid var(--line); padding: .3rem .3rem .3rem 1rem; border-radius: 14px; }
+.barcodeInput > svg { font-size: 1.5rem; flex-shrink: 0; }
+.barcodeInput input { border: none; padding: .5rem .1rem; }
+.barcodeInput .button { padding: .8rem 1rem; }
+.textButton { background: transparent; border: 0; padding: .3rem 0; color: hsl(var(--primary)); }
+.textButton:hover:not(:disabled) { background: transparent; text-decoration: underline; }
+.examples { margin-top: 2.5rem; }
+.examples > div { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.examples a {
+  display: flex; align-items: center; gap: .55rem; font-weight: 600;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
+}
+.examples a:hover { background: var(--soft); }
+@media (min-width: 951px) and (max-width: 1150px) {
+  .examples > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.examples h2 { margin-bottom: 1rem; }
+.examples button, .examples a { text-align: left; justify-content: space-between; padding: 1.3rem; font-size: 1.04rem; }
+.examples small, .priceCard small { display: block; font-size: .85rem; margin-top: .4rem; font-weight: 400; }
+.examples svg { color: hsl(var(--primary)); flex-shrink: 0; }
+.formGroup { margin-bottom: 1rem; }
+.formGroup label { margin-bottom: .5rem; }
+.authForm h2 { font-size: 2.3rem; }
+.authForm .button { margin-top: 1.5rem; }
+.switchMode { margin-top: 1rem; text-align: center; }
+.switchMode button { display: inline-flex; }
+.error, .errorMessage, .warningMessage { color: var(--danger); }
+.success { color: hsl(var(--primary)); }
+.panel, .notice { max-width: 820px; margin: auto; }
+.notice { margin-bottom: 1rem; background: var(--soft); padding: 1rem; border-radius: 12px; }
+.panel h1, .productHeader h1, .profileHeader h1 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); overflow-wrap: anywhere; }
+.fields, .analysis { grid-template-columns: repeat(2, minmax(0,1fr)); margin: 1.5rem 0; }
+.actions { justify-content: flex-end; flex-wrap: wrap; margin-top: 1.5rem; }
+.productImage { width: 112px; height: 112px; object-fit: contain; border-radius: 14px; background: white; margin-bottom: 1rem; }
+.productHeader { gap: 1.5rem; flex-wrap: wrap; }
+.productHeader p { margin: .3rem 0; }
+.priceCard { margin-left: auto; background: var(--soft); padding: 1rem 1.45rem; border-radius: 14px; }
+.priceCard strong { font-size: 1.75rem; }
+.analysis { gap: 3rem; padding: 2rem 0; border-block: 1px solid var(--line); }
+.analysis a, .productHeader a { color: hsl(var(--primary)); font-size: .89rem; font-weight: 550; }
+.analysis table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+.analysis td, .analysis th { border-bottom: 1px solid var(--line); padding: .65rem 0; text-align: right; }
+.analysis td:first-child, .analysis th:first-child { text-align: left; }
+.analysis th { color: var(--subtle); font-weight: 500; }
+.analysis td:last-child { font-weight: 650; }
+.reference { margin: 1rem 0; }
+.reference span { display: flex; justify-content: space-between; }
+.reference progress { width: 100%; height: 9px; border: 0; border-radius: 5px; overflow: hidden; background: var(--soft); }
+.reference progress::-webkit-progress-bar { background: var(--soft); }
+.reference progress::-webkit-progress-value { background: hsl(var(--primary)); border-radius: 5px; }
+.details { display: grid; gap: 1rem; justify-items: start; }
+.details details { width: 100%; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.details p { margin-top: .5rem; }
+.foodWarnings {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--danger) 7%, var(--paper));
+  border-left: 4px solid var(--danger);
+}
+.foodWarnings p {
+  display: flex;
+  gap: .65rem;
+  color: var(--danger);
+  overflow-wrap: anywhere;
+}
+.foodWarnings p + p { margin-top: .6rem; }
+.foodWarnings svg { flex-shrink: 0; font-size: 1.2rem; margin-top: .15rem; }
+.foodWarnings a { text-decoration: underline; font-size: .9rem; }
+
+.financialGoals, .statsSection, .statsGrid, .trendsSection, .chartContainer, .noDataMessage, .recentlyScanned,
+.insightsContainer, .errorMessage, .loadingMessage, .categoryBreakdown { margin-top: 1.5rem; }
+.financialGoals > div, .statCard { padding: 1.5rem; overflow-wrap: anywhere; }
+.financialGoals > div { display: flex; flex-direction: column; gap: .85rem; align-items: flex-start; }
+.financialGoals button { font-size: .9rem; padding: .7rem 1rem; }
+.financialGoals form, .challengeDetails, .progressBar { width: 100%; }
+.financialGoals form { display: grid; gap: .75rem; }
+.challengeButtons { flex-wrap: wrap; }
+.progressBar { height: 8px; background: var(--soft); border-radius: 6px; overflow: hidden; margin: .8rem 0; }
+.progressFill { background: hsl(var(--primary)); height: 100%; }
+.exceeded .progressFill { background: var(--danger); }
+.warning .progressFill { background: var(--accent); }
+.statsGrid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.statCard p:last-child { color: hsl(var(--primary)); font-size: clamp(1.25rem,2.3vw,1.8rem); font-weight: 650; margin-top: .6rem; }
+.statCard p { margin-top: .5rem; }
+.trendsTabs, .insightTabs, .insightsHeader { flex-wrap: wrap; margin: 1rem 0; }
+.trendsChart, .chartContainer, .categoryGrid { margin-top: 1rem; }
+.categoryCard, .insightCard { background: hsl(var(--background)); border-radius: 12px; padding: 1.2rem; overflow-wrap: anywhere; }
+.categoryCard p, .insightCard p { margin-top: .5rem; }
+.customTooltip { padding: 1rem; }
+.productItem, .insightsHeader { display: flex; justify-content: space-between; gap: 1rem; }
+.profileHeader { display: grid; grid-template-columns: auto 1fr auto; gap: .3rem 1.3rem; align-items: center; }
+.profileIcon { grid-row: span 2; color: hsl(var(--primary)); }
+.profileEmail { margin: 0; overflow-wrap: anywhere; }
+.logoutButtonContainer { grid-column: 3; grid-row: 1 / 3; }
+.scanList, .insightsList { display: grid; gap: .8rem; margin-top: 1rem; }
+.scanItem { padding: 1.2rem; text-align: left; justify-content: flex-start; }
+.scanItemImage, .insightImage { width: 60px; height: 60px; object-fit: contain; }
+.scanItemDetailsContainer { color: var(--subtle); margin-top: .45rem; }
+.insightsHeaderText span, .insightDate, .noInsights, .insightText { color: var(--subtle); }
+.insightText, .loadMoreButton { margin-top: .8rem; }
+.insightTabs { width: 100%; }
+.insightTabs button, .trendsTabs button { padding: .6rem .9rem; }
+.loadingScreen { display: grid; place-items: center; padding: 4rem; }
+@media (max-width: 950px) {
+  .hero h1 { font-size: 5.5vw; }
+  .hero p { font-size: 1rem; }
+  .features { gap: 1.5rem; }
+  .statsGrid { grid-template-columns: 1fr 1fr; }
+  .analysis { gap: 1.5rem; }
+  .financialGoals, .insightsGrid { grid-template-columns: 1fr; }
+  .examples > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .examples button, .examples a { padding: 1rem; }
+  .scanner, .container { grid-template-columns: .75fr 1.25fr; }
+}
+@media (max-width: 700px) {
+  .examples > div { grid-template-columns: 1fr; }
+  .header { min-height: 70px; flex-wrap: wrap; gap: .25rem; }
+  .headerTitle { font-size: 1.22rem; }
+  .headerControls { gap: .15rem; }
+  .headerControls a, .headerControls button { padding: .6rem; font-size: .86rem; }
+  .headerControls a svg { display: none; }
+  .hero, .scanner, .container, .features, .analysis, .statsSection, .fields { grid-template-columns: 1fr; gap: 1.15rem; }
+  .hero { margin-top: 1rem; gap: 2rem; }
+  .hero h1 { font-size: min(10.7vw, 3.6rem); }
+  .hero p { margin: 1rem 0 1.4rem; }
+  .features { margin: 2.5rem 0; gap: 1.8rem; }
+  .footerSection, .footerSection span { display: block; margin: 0; }
+  .footerSection a { margin-top: 1rem; }
+  .scanPage, .container, .profileContainer, .expenditurePage { margin-top: 1rem; }
+  .scanner, .container { gap: 0; }
+  .scanPhoto, .container::before { min-height: 145px; background-position: center 43%; }
+  .scanControls, .authForm { padding: 1.4rem; }
+  .barcodeInput .button { padding: .7rem .8rem; }
+  .barcodeInput .button svg, .profileIcon { display: none; }
+  .barcodeInput { padding-left: .6rem; }
+  .textButton { font-size: .89rem; }
+  .profileHeader { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
+  .categoryGrid { grid-template-columns: 1fr 1fr; }
+  .actions { justify-content: flex-start; }
+  .actions button { padding: .8rem; font-size: .87rem; }
+  .priceCard { margin: 0; }
+  .analysis table { font-size: .82rem; }
+  .analysis td, .analysis th { padding: .6rem .15rem; }
+  .statCard { padding: 1rem; }
+  .statsGrid { gap: .7rem; }
+  .statCard h3 { font-size: 1rem; }
+  .statCard p:last-child { font-size: 1.15rem; }
+}
+@media (max-width: 410px) {
+  .headerControls:has(a[aria-current]) { width: 100%; justify-content: space-between; }
+  .header { padding-top: .9rem; }
+  .barcodeInput > svg { display: none; }
+}
+
+.demoBar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin: 1.25rem 0; }
+.demoBar .button { padding: .75rem 1rem; font-size: .95rem; }
+.demoGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.nutritionSummary { margin: 1.25rem 0; padding: 1.2rem; border: 1px solid var(--line); border-radius: 12px; background: hsl(var(--background)); }
+.nutritionSummary > p { margin: .35rem 0 1rem; color: var(--subtle); }
+.nutritionTotals { display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: .75rem; }
+.nutritionTotal { display: flex; flex-direction: column; gap: .35rem; padding: .85rem; border-radius: 9px; background: hsl(var(--muted)); }
+.nutritionTotal span { font-size: .9rem; }
+.nutritionTotal strong { font-size: 1.15rem; }
+.nutritionTotal small { font-size: .75rem; color: var(--subtle); }
+.nutritionAlert { margin: 1rem 0; padding: .9rem 1rem; border: 1px solid var(--danger); border-left: 5px solid var(--danger); border-radius: 9px; color: var(--danger); background: color-mix(in srgb, var(--danger) 8%, transparent); }
+.nutritionAlert p { margin: .25rem 0; }
+.nutritionAlert small { display: block; margin-top: .35rem; }
+.demoGrid small { display: block; margin-top: .35rem; }
+.demoGrid strong { display: block; margin-top: .5rem; }
+@media (max-width: 650px) { .demoGrid { grid-template-columns: 1fr; } }
